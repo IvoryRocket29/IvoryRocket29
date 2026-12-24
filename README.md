@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hello world, I'm IvoryRocket29 ✌️
 
-<!--
-**IvoryRocket29/IvoryRocket29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer who enjoys blogging
 
-Here are some ideas to get you started:
+I'm a AI engineer. One more refactor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Away from the keyboard
+
+- Loves football
+- A firm believer in good documentation
+
+## Tech I use
+
+- `TypeScript & React`
+- `HTML & CSS`
+- `PHP`
+- `TypeScript & Node.js`
+- `Perl`
+- `Python & PyTorch`
+- `TypeScript`
+
+## Spoken languages
+
+- Native Croatian, fluent Danish
+
+## Who am I
+
+- 💬 Ask me about databases
+- 🔭 Currently building a game prototype
+- 🌱 Learning Finnish and Mandarin
+
+## Currently
+
+- 🧪 Exploring databases
+- 🔨 Building a game prototype
+- 📚 Learning Elixir and Ruby
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
